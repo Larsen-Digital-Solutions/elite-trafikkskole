@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Trafikkskole i Haugesund og Karmøy | Elite Trafikkskole</title>
+  <meta name="description" content="Ta førerkortet trygt hos Elite Trafikkskole i Haugesund og Karmøy. Klasse B, BE, B96, A og A1, MC- og lastsikringskurs. Personlig og tilpasset opplæring med sju erfarne trafikklærere.">
+  <link rel="canonical" href="https://www.elitetrafikkskole.no/">
+  <meta name="theme-color" content="#15171C">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Elite Trafikkskole">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:title" content="Trafikkskole i Haugesund og Karmøy | Elite Trafikkskole">
+  <meta property="og:description" content="Personlig og tilpasset føreropplæring i klasse B, BE, B96, A og A1 i Haugesund og Karmøy. Sju erfarne trafikklærere.">
+  <meta property="og:url" content="https://www.elitetrafikkskole.no/">
+  <meta property="og:image" content="https://www.elitetrafikkskole.no/img/hero2.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trafikkskole i Haugesund og Karmøy | Elite Trafikkskole">
+  <meta name="twitter:description" content="Personlig føreropplæring i klasse B, BE, B96, A og A1. Haugesund og Karmøy.">
+  <meta name="twitter:image" content="https://www.elitetrafikkskole.no/img/hero2.png">
+  <meta name="geo.region" content="NO-11">
+  <meta name="geo.placename" content="Haugesund">
+  <meta name="geo.position" content="59.4138;5.2680">
+  <meta name="ICBM" content="59.4138, 5.2680">
+  <link rel="stylesheet" href="css/styles.css?v=37">
+  <style>
+    /* Kommende kurs (forside-teaser) */
+    .kt-grid { display: grid; gap: 1.1rem; max-width: 920px; margin-inline: auto; }
+    @media (min-width: 680px) { .kt-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); } }
+    .kt-grid > p { grid-column: 1 / -1; }
+    .kt-card { display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; padding: 1.25rem 1.35rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-card); box-shadow: var(--shadow-sm); transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease); }
+    .kt-card:hover { border-color: rgba(216,31,42,.4); box-shadow: var(--shadow-md); transform: translateY(-3px); }
+    .kt-card.is-full { opacity: .72; }
+    .kt-date { text-align: center; width: 60px; flex: none; align-self: start; background: var(--ink); color: #fff; border-radius: 14px; padding: .6rem 0; line-height: 1; }
+    .kt-date b { display: block; font-family: var(--font-display); font-size: 1.6rem; }
+    .kt-date span { display: block; font-size: .66rem; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.7); margin-top: .3rem; }
+    .kt-body { min-width: 0; }
+    .kt-top { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+    .kt-top h3 { font-size: 1.12rem; margin: 0; }
+    .kt-tag { font-family: var(--font-display); font-weight: 700; font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: rgba(216,31,42,.1); padding: .22rem .55rem; border-radius: 999px; }
+    .kt-meta { font-size: .86rem; color: var(--muted); margin: .45rem 0 0; line-height: 1.45; }
+    .kt-foot { display: flex; align-items: center; gap: .6rem 1rem; margin-top: 1rem; flex-wrap: wrap; }
+    .kt-price { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; color: var(--ink); }
+    .kt-left { font-size: .78rem; font-weight: 600; color: var(--accent); }
+    .kt-full { font-size: .78rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--hairline); padding: .3rem .7rem; border-radius: 999px; }
+    .kt-foot .btn { margin-left: auto; }
+    /* Pris-teaser kort */
+    .ptease-grid { display: grid; gap: 1.1rem; grid-template-columns: 1fr; max-width: 960px; margin-inline: auto; }
+    @media (min-width: 720px) { .ptease-grid { grid-template-columns: repeat(3, 1fr); } }
+    .ptease { text-align: center; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--r-card); box-shadow: var(--shadow-sm); padding: clamp(1.6rem, 3vw, 2.2rem) 1.4rem; transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease); }
+    .ptease:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(216,31,42,.35); }
+    .ptease__ic { width: 54px; height: 54px; margin: 0 auto 1.05rem; border-radius: 15px; display: grid; place-items: center; background: rgba(216,31,42,.1); color: var(--accent); }
+    .ptease__ic svg { width: 26px; height: 26px; }
+    .ptease__cat { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .ptease__price { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 4vw, 2.6rem); color: var(--brand); line-height: 1; margin: .55rem 0 .35rem; display: flex; align-items: baseline; justify-content: center; gap: .45rem; }
+    .ptease__price small { font-size: .72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
+    .ptease__unit { display: block; font-size: .9rem; color: var(--muted); }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","additionalType":"https://schema.org/EducationalOrganization","@id":"https://www.elitetrafikkskole.no/#trafikkskole","name":"Elite Trafikkskole AS","description":"Trafikkskole i Haugesund og Karmøy. Personlig føreropplæring i klasse B, BE, B96, A og A1, samt MC grunnkurs og lastsikringskurs.","url":"https://www.elitetrafikkskole.no/","image":"https://www.elitetrafikkskole.no/img/hero2.png","email":"elitetrafikkskole@gmail.com","telephone":"+4790508060","priceRange":"$$","foundingDate":"2021","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"67"},"address":{"@type":"PostalAddress","streetAddress":"Øvregata 186","postalCode":"5525","addressLocality":"Haugesund","addressRegion":"Rogaland","addressCountry":"NO"},"geo":{"@type":"GeoCoordinates","latitude":59.4138,"longitude":5.2680},"areaServed":[{"@type":"City","name":"Haugesund"},{"@type":"Place","name":"Karmøy"}],"memberOf":[{"@type":"Organization","name":"Trafikkforum","url":"https://trafikkforum.no"},{"@type":"Organization","name":"Norges Trafikkskoleforbund","url":"https://ntsf.no"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Klasse B – bil"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Klasse BE – tilhenger"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Klasse A og A1 – motorsykkel"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"MC grunnkurs"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lastsikringskurs"}}]}</script>
+</head>
+<body>
+  <a href="#hovedinnhold" class="skip-link">Hopp til innhold</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Elite Trafikkskole, forside"><img decoding="async" class="brand__logo" src="img/logo.png" alt="Elite Trafikkskole"></a>
+
+      <nav class="nav__links" aria-label="Hovedmeny">
+        <a href="index.html" aria-current="page">Hjem</a>
+        <div class="has-dd">
+          <button class="dd__btn" aria-haspopup="true" aria-expanded="false">Opplæring
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="dd__panel" role="menu">
+            <a href="klasse-b.html" role="menuitem"><span class="dd__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l1.5-4.5A2 2 0 0 1 8.4 7h7.2a2 2 0 0 1 1.9 1.5L19 13M5 13h14v4H5z"/><circle cx="8" cy="17" r="1.4"/><circle cx="16" cy="17" r="1.4"/></svg></span><span><b>Klasse B – Bil</b><span>Manuell eller automat</span></span></a>
+            <a href="klasse-mc.html" role="menuitem"><span class="dd__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9 9h4l3 4h2.5M9 9l-1-2"/></svg></span><span><b>Klasse A og A1 – MC</b><span>Tung og lett motorsykkel</span></span></a>
+            <a href="klasse-be.html" role="menuitem"><span class="dd__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9v6H3zM12 11h6l3 3v0h-9z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg></span><span><b>Klasse BE/B96</b><span>Bil med tilhenger</span></span></a>
+          </div>
+        </div>
+        <a href="priser.html">Priser</a>
+        <a href="booking.html">Booking</a>
+        <a href="om-oss.html">Om oss</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a class="nav__login" href="https://minside.tabs.no" target="_blank" rel="noopener" aria-label="Elevinnlogging i TABS (åpner nytt vindu)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17 15 12 10 7M15 12H3"/></svg>
+          Elevinnlogging
+        </a>
+        <a class="btn btn--primary" href="kontakt.html">Meld deg på
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+      </div>
+
+      <button class="nav__burger" aria-label="Åpne meny" aria-expanded="false" aria-controls="mobilmeny">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- mobilmeny -->
+  <div class="mobile-menu" id="mobilmeny">
+    <a class="m-link" href="index.html">Hjem</a>
+    <span class="m-link" style="cursor:default;opacity:.7">Opplæring</span>
+    <div class="m-sub">
+      <a href="klasse-b.html">Klasse B – Bil</a>
+      <a href="klasse-mc.html">Klasse A / A1</a>
+      <a href="klasse-be.html">Klasse BE/B96</a>
+    </div>
+    <a class="m-link" href="priser.html">Priser</a>
+    <a class="m-link" href="booking.html">Booking</a>
+    <a class="m-link" href="om-oss.html">Om oss</a>
+    <a class="m-link" href="kontakt.html">Kontakt</a>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--ghost btn--block" href="https://minside.tabs.no" target="_blank" rel="noopener">Elevinnlogging
+        <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17 15 12 10 7M15 12H3"/></svg></span>
+      </a>
+      <a class="btn btn--primary btn--block" href="kontakt.html">Meld deg på
+        <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+    </div>
+  </div>
+
+  <main id="hovedinnhold">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img decoding="async" src="img/hero2.png" alt="" width="1544" height="586" fetchpriority="high">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <span data-nav-sentinel style="position:absolute;top:90px;height:1px;width:1px"></span>
+      <div class="container hero__inner">
+        <div class="hero__main">
+          <span class="eyebrow">Haugesund &amp; Karmøy</span>
+          <h1>Trafikkskole i Haugesund og Karmøy</h1>
+          <p class="lead">Ta lappen i ditt tempo. Personlig føreropplæring på bil, motorsykkel og tilhenger – klasse B, BE, B96, A og&nbsp;A1.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary btn--lg" href="kontakt.html">Meld deg på
+              <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </a>
+            <a class="btn btn--glass btn--lg" href="priser.html#kalkulator">Prøv vår priskalkulator
+              <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__badges">
+          <span class="hero__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Sju erfarne trafikklærere</span>
+          <span class="hero__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>To avdelinger – Haugesund &amp; Karmøy</span>
+          <span class="hero__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Medlem av Trafikkforum &amp; NTSF</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KLASSER ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Hva vil du ta?</h2>
+          <p class="lead">Vi tar deg hele veien – fra første kjøretime til bestått prøve – tilpasset ditt nivå, tempo og behov.</p>
+        </div>
+        <div class="lic-grid">
+          <a class="lic reveal" href="klasse-b.html">
+            <div class="lic__bg"><img decoding="async" src="img/manuell.jpg" alt="Klasse B – bil hos Elite Trafikkskole" loading="lazy" width="720" height="560"></div>
+            <div class="lic__body"><span class="lic__code">Klasse B</span><h3 class="lic__title">Bil</h3><p class="lic__desc">Personbil – manuell eller automat.</p><span class="lic__more">Les mer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </a>
+          <a class="lic reveal" data-delay="1" href="klasse-mc.html">
+            <div class="lic__bg"><img decoding="async" src="img/motorsykkel.png" alt="Klasse A – tung motorsykkel hos Elite Trafikkskole" loading="lazy" width="720" height="560"></div>
+            <div class="lic__body"><span class="lic__code">Klasse A</span><h3 class="lic__title">Tung MC</h3><p class="lic__desc">Tung motorsykkel. Inkl. obligatorisk MC grunnkurs.</p><span class="lic__more">Les mer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </a>
+          <a class="lic reveal" data-delay="2" href="klasse-mc.html">
+            <div class="lic__bg"><img decoding="async" src="img/lett-mc.png" alt="Klasse A1 – lett motorsykkel hos Elite Trafikkskole" loading="lazy" width="720" height="560"></div>
+            <div class="lic__body"><span class="lic__code">Klasse A1</span><h3 class="lic__title">Lett MC</h3><p class="lic__desc">Lett motorsykkel – fra 16 år.</p><span class="lic__more">Les mer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </a>
+          <a class="lic reveal" href="klasse-be.html">
+            <div class="lic__bg"><img decoding="async" src="img/bil-campingvogn.webp" alt="Klasse BE – bil med tilhenger hos Elite Trafikkskole" loading="lazy" width="720" height="560"></div>
+            <div class="lic__body"><span class="lic__code">Klasse BE</span><h3 class="lic__title">Tilhenger</h3><p class="lic__desc">Bil med stor og tung tilhenger.</p><span class="lic__more">Les mer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </a>
+          <a class="lic reveal" data-delay="1" href="klasse-be.html">
+            <div class="lic__bg"><img decoding="async" src="img/tilhenger.jpg" alt="Klasse B96 – bil med tilhenger hos Elite Trafikkskole" loading="lazy" width="720" height="560"></div>
+            <div class="lic__body"><span class="lic__code">Klasse B96</span><h3 class="lic__title">Lett tilhenger</h3><p class="lic__desc">Bil med tilhenger – utvidet totalvekt.</p><span class="lic__more">Les mer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </a>
+          <a class="lic reveal" data-delay="2" href="klasse-be.html#lastsikring">
+            <div class="lic__bg"><img decoding="async" src="img/lastsikringskurs.png" alt="Lastsikringskurs hos Elite Trafikkskole" loading="lazy" width="720" height="560"></div>
+            <div class="lic__body"><span class="lic__code">Kurs</span><h3 class="lic__title">Lastsikringskurs</h3><p class="lic__desc">Lær å sikre last trygt og riktig.</p><span class="lic__more">Les mer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRIS-TEASER ===================== -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">Priser</span>
+          <h2>Hva koster lappen?</h2>
+          <p class="measure" style="margin:.9rem auto 0">Du betaler kun for det du trenger, uten skjulte gebyrer. Her ser du prisen på en kjøretime i hver klasse – bruk priskalkulatoren for et komplett estimat.</p>
+        </div>
+        <div class="ptease-grid reveal">
+          <div class="ptease">
+            <div class="ptease__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l1.5-4.5A2 2 0 0 1 8.4 7h7.2a2 2 0 0 1 1.9 1.5L19 13M5 13h14v4H5z"/><circle cx="8" cy="17" r="1.4"/><circle cx="16" cy="17" r="1.4"/></svg></div>
+            <span class="ptease__cat">Bil · Klasse B</span>
+            <div class="ptease__price"><small>fra</small>960 kr</div>
+            <span class="ptease__unit">per kjøretime (45 min)</span>
+          </div>
+          <div class="ptease">
+            <div class="ptease__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9 9h4l3 4h2.5M9 9l-1-2"/></svg></div>
+            <span class="ptease__cat">Motorsykkel · A og A1</span>
+            <div class="ptease__price"><small>fra</small>1 275 kr</div>
+            <span class="ptease__unit">per kjøretime (45 min)</span>
+          </div>
+          <div class="ptease">
+            <div class="ptease__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h9v6H3zM12 11h6l3 3v0h-9z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg></div>
+            <span class="ptease__cat">Tilhenger · BE og B96</span>
+            <div class="ptease__price"><small>fra</small>980 kr</div>
+            <span class="ptease__unit">per kjøretime (45 min)</span>
+          </div>
+        </div>
+        <div class="center reveal" style="margin-top:2.1rem">
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn--primary" href="priser.html#kalkulator">Prøv vår priskalkulator<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+            <a class="btn btn--ghost" href="priser.html">Se alle priser<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ANMELDELSER ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">Anmeldelser</span>
+          <h2>Hva elevene sier om oss</h2>
+          <div class="reviews-head" style="justify-content:center;margin-top:1.2rem">
+            <span class="gbadge"><svg class="gbadge__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.16c-.27 1.4-1.07 2.59-2.28 3.39v2.82h3.69C21.64 18.4 23 15.6 23 12.27Z"/><path fill="#34A853" d="M12 24c3.08 0 5.66-1.02 7.55-2.77l-3.69-2.82c-1.02.69-2.33 1.1-3.86 1.1-2.97 0-5.48-2-6.38-4.69H1.79v2.91C3.67 21.42 7.55 24 12 24Z"/><path fill="#FBBC05" d="M5.62 14.82a7.2 7.2 0 0 1 0-4.64V7.27H1.79a12 12 0 0 0 0 9.46l3.83-2.91Z"/><path fill="#EA4335" d="M12 4.75c1.68 0 3.18.58 4.36 1.71l3.27-3.27C17.66 1.27 15.08 0 12 0 7.55 0 3.67 2.58 1.79 6.27l3.83 2.91C6.52 6.75 9.03 4.75 12 4.75Z"/></svg><b>4,9</b><span class="stars" aria-hidden="true">★★★★★</span> <span>67 Google-anmeldelser</span></span>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <figure class="quote card reveal">
+            <div class="quote__stars" aria-label="Fem av fem stjerner">★★★★★</div>
+            <blockquote><p>Great traffic school with a patient, skilled, and supportive instructor. Highly recommended.</p></blockquote>
+            <figcaption class="quote__by"><span class="quote__avatar" style="background:var(--accent);color:#fff">AM</span><span><b>Abasi M.</b><span class="quote__src">Google · 3 uker siden</span></span></figcaption>
+          </figure>
+          <figure class="quote card reveal" data-delay="1">
+            <div class="quote__stars" aria-label="Fem av fem stjerner">★★★★★</div>
+            <blockquote><p>Excellent and professional teachers! En trygg og god opplevelse fra start til slutt.</p></blockquote>
+            <figcaption class="quote__by"><span class="quote__avatar" style="background:var(--accent);color:#fff">MR</span><span><b>mikaelron</b><span class="quote__src">Google · 8 måneder siden</span></span></figcaption>
+          </figure>
+          <figure class="quote card reveal" data-delay="2">
+            <div class="quote__stars" aria-label="Fem av fem stjerner">★★★★★</div>
+            <blockquote><p>Klarte førerprøven på første forsøk! Jon Kjetil var dyktig og utrolig tålmodig – hele veien følte jeg meg trygg og godt ivaretatt.</p></blockquote>
+            <figcaption class="quote__by"><span class="quote__avatar" style="background:var(--accent);color:#fff">KL</span><span><b>Kateryna L.</b><span class="quote__src">Google · 1 år siden</span></span></figcaption>
+          </figure>
+        </div>
+        <div class="center reveal mt-2">
+          <a class="btn btn--ghost" href="https://search.google.com/local/reviews?placeid=ChIJn4OheOqfO0YRp_oh-iqN4SI" target="_blank" rel="noopener">Les alle 67 anmeldelser på Google
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KOMMENDE KURS ===================== -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">Kommende kurs</span>
+          <h2>Meld deg på neste kurs</h2>
+          <p class="measure" style="margin:.9rem auto 0">Sikre deg plass på neste kurs hos oss. Ledige plasser oppdateres fortløpende.</p>
+        </div>
+        <div class="kt-grid reveal" data-kurs-teaser>
+          <p class="muted center">Laster kommende kurs …</p>
+        </div>
+        <div class="center reveal mt-2">
+          <a class="btn btn--ghost" href="booking.html">Se hele kalenderen
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">Spørsmål og svar</span>
+          <h2>Ofte stilte spørsmål</h2>
+        </div>
+        <div class="faq reveal" style="max-width:780px;margin-inline:auto">
+          <details><summary>Hvilke klasser kan jeg ta hos dere? <span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>Vi tilbyr klasse B (bil – manuell og automat), BE og B96 (bil med tilhenger), og A og A1 (motorsykkel), i tillegg til MC grunnkurs og lastsikringskurs. Vi har avdelinger i Haugesund og Karmøy.</p></div></details>
+          <details><summary>Hvordan blir jeg elev og booker time? <span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>Registrer deg som elev via «Meld deg på», så logger du inn og booker kjøretimer og melder deg på kurs i bookingsystemet vårt. Du kan også ringe oss på <a href="tel:+4790508060">90 50 80 60</a>.</p></div></details>
+          <details><summary>Hva koster det? <span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>Du betaler kun for det du trenger, uten skjulte gebyrer. En kjøretime i klasse B koster fra 960 kr (45 min). Se full prisoversikt på <a href="priser.html">prissiden vår</a>.</p></div></details>
+          <details><summary>Tilbyr dere både manuell og automat? <span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>Ja. Akkurat nå tar vi inn nye elever på automat, mens manuell er midlertidig stoppet. Med automat slipper du clutch og gir og kan bruke mer fokus på trafikken.</p></div></details>
+          <details><summary>Hvor gammel må jeg være for å begynne? <span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>Du kan ta trafikalt grunnkurs fra du fyller 15 år og øvelseskjøre bil fra 16 år. Førerkort i klasse B får du tidligst ved fylte 18 år. For motorsykkel er aldersgrensen 16 år (A1), 18 år (A2) og 24 år (A – eller 20 år trinnvis).</p></div></details>
+          <details><summary>Hvor holder dere til? <span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__body"><p>Vi har avdelinger i Haugesund og Karmøy. Besøksadressen er Øvregata 186, 5525 Haugesund, og kurslokalet vårt er på Solvang, Skjoldavegen 117, 5519 Haugesund.</p></div></details>
+        </div>
+      </div>
+    </section>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvilke klasser kan jeg ta hos dere?","acceptedAnswer":{"@type":"Answer","text":"Vi tilbyr klasse B (bil – manuell og automat), BE og B96 (bil med tilhenger), og A og A1 (motorsykkel), i tillegg til MC grunnkurs og lastsikringskurs. Avdelinger i Haugesund og Karmøy."}},{"@type":"Question","name":"Hvordan blir jeg elev og booker time?","acceptedAnswer":{"@type":"Answer","text":"Registrer deg som elev, så logger du inn og booker kjøretimer og melder deg på kurs i bookingsystemet. Du kan også ringe oss på 90 50 80 60."}},{"@type":"Question","name":"Hva koster det?","acceptedAnswer":{"@type":"Answer","text":"Du betaler kun for det du trenger, uten skjulte gebyrer. En kjøretime i klasse B koster fra 960 kr (45 min). Se full prisoversikt på prissiden."}},{"@type":"Question","name":"Tilbyr dere både manuell og automat?","acceptedAnswer":{"@type":"Answer","text":"Ja. Akkurat nå tar vi inn nye elever på automat, mens manuell er midlertidig stoppet."}},{"@type":"Question","name":"Hvor gammel må jeg være for å begynne?","acceptedAnswer":{"@type":"Answer","text":"Trafikalt grunnkurs fra 15 år, øvelseskjøring bil fra 16 år, og førerkort klasse B fra 18 år. For motorsykkel: 16 år (A1), 18 år (A2) og 24 år (A, eller 20 år trinnvis)."}},{"@type":"Question","name":"Hvor holder dere til?","acceptedAnswer":{"@type":"Answer","text":"Avdelinger i Haugesund og Karmøy. Besøksadresse Øvregata 186, 5525 Haugesund, og kurslokale på Solvang, Skjoldavegen 117, 5519 Haugesund."}}]}</script>
+
+    <!-- ===================== FØLG OSS ===================== -->
+    <section class="section section--soft" style="padding-block:clamp(38px,4.5vw,58px)">
+      <div class="container">
+        <div class="section-head section-head--center reveal" style="margin-bottom:1.4rem"><h2 style="font-size:clamp(1.5rem,2.4vw,2rem)">Følg oss</h2><p style="color:var(--muted);margin-top:.5rem">Kjøretips, nyheter og hverdagen hos Elite Trafikkskole.</p></div>
+        <div class="follow reveal">
+          <a class="follow__btn" href="https://www.instagram.com/elitetrafikkskole" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><b>Instagram</b><small>@elitetrafikkskole</small></span></a>
+          <a class="follow__btn" href="https://www.facebook.com/EliteTrafikkskole/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h2.7l.4-3H13V9.1c0-.87.3-1.46 1.56-1.46H16.2V5.02C15.86 4.97 14.84 4.9 13.85 4.9c-2.06 0-3.47 1.26-3.47 3.57V11H7.7v3h2.68v8H13Z"/></svg><span><b>Facebook</b><small>Elite Trafikkskole</small></span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Elite Trafikkskole, forside">
+            <img decoding="async" class="brand__logo" src="img/logo-white.png" style="height:48px;width:auto;background:none;padding:0;border:0;border-radius:0;box-shadow:none;filter:none" alt="Elite Trafikkskole">
+          </a>
+          <p class="footer__about">Moderne og profesjonell trafikkskole med avdelinger i Haugesund og Karmøy. Vi hjelper deg trygt og effektivt hele veien mot førerkortet.</p>
+          <div class="footer__social"><a href="https://www.instagram.com/elitetrafikkskole" target="_blank" rel="noopener" aria-label="Følg Elite Trafikkskole på Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/EliteTrafikkskole/" target="_blank" rel="noopener" aria-label="Følg Elite Trafikkskole på Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h2.7l.4-3H13V9.1c0-.87.3-1.46 1.56-1.46H16.2V5.02C15.86 4.97 14.84 4.9 13.85 4.9c-2.06 0-3.47 1.26-3.47 3.57V11H7.7v3h2.68v8H13Z"/></svg></a></div>
+        </div>
+        <div>
+          <h4>Opplæring</h4>
+          <ul>
+            <li><a href="klasse-b.html">Klasse B – Bil</a></li>
+            <li><a href="klasse-mc.html">Klasse A &amp; A1 – MC</a></li>
+            <li><a href="klasse-be.html">Klasse BE/B96</a></li>
+            <li><a href="priser.html">Priser</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul class="footer__contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2 1.5a11 11 0 0 0 5 5L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:+4790508060">90 50 80 60</a></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:elitetrafikkskole@gmail.com">elitetrafikkskole@gmail.com</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Øvregata 186, 5525 Haugesund</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17 15 12 10 7M15 12H3"/></svg><a href="https://minside.tabs.no" target="_blank" rel="noopener">Elevinnlogging (TABS)</a></li>
+          </ul>
+          
+        </div>
+      </div>
+      <div class="footer__members"><span>Stolt medlem av</span><img src="img/trafikkforum-logo.png" alt="Trafikkforum"><img src="img/ntsf-logo.png" alt="Norges Trafikkskoleforbund"></div>
+      <div class="footer__bar">
+        <span>© <span data-year>2026</span> Elite Trafikkskole AS · Org.nr 927 941 252</span>
+        <a href="vilkar.html">Vilkår</a>
+        <span>Levert av Larsen Digital Solutions</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- mobil sticky-bar -->
+  <div class="mbar">
+    <a class="btn btn--ghost" href="priser.html">Se priser</a>
+    <a class="btn btn--primary" href="kontakt.html">Meld deg på
+      <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+  </div>
+
+  <script src="js/main.js?v=13" defer></script>
+  <script src="js/kommende-kurs.js?v=5" defer></script>
+</body>
+</html>
